@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maha Bharathi ❤️ Karthi Kannan | Wedding Invitation</title>
+  <meta name="description" content="Wedding invitation of Maha Bharathi and Karthi Kannan - 13 September 2026">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Tamil:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="loader">
+    <div class="loader-ring"></div>
+    <p>திருமண அழைப்பிதழ்</p>
+  </div>
+
+  <button class="music-btn" id="musicBtn" aria-label="Music">♪</button>
+  <audio id="bgMusic" loop preload="none">
+    <!-- Optional: add music.mp3 inside the project folder and uncomment the source below -->
+    <!-- <source src="music.mp3" type="audio/mpeg"> -->
+  </audio>
+
+  <header class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content reveal">
+      <p class="eyebrow">💐 திருமண அழைப்பிதழ் 💐</p>
+      <p class="tamil-small">மனமக்கள்</p>
+      <h1>Maha Bharathi</h1>
+      <div class="amp">&amp;</div>
+      <h1>Karthi Kannan</h1>
+      <p class="date-big">13 • 09 • 2026</p>
+      <p class="tamil-small">ஞாயிற்றுக்கிழமை</p>
+      <button class="gold-btn" onclick="document.getElementById('invitation').scrollIntoView({behavior:'smooth'})">
+        அழைப்பிதழை திறக்க
+      </button>
+    </div>
+  </header>
+
+  <main id="invitation">
+
+    <section class="intro reveal">
+      <p class="section-kicker">WITH LOVE &amp; BLESSINGS</p>
+      <h2>இரு மனங்கள்<br>ஒரு அழகான பயணம்</h2>
+      <p>
+        எங்கள் வாழ்வின் இனிய நாளில் தாங்களும் குடும்பத்தினரும்
+        கலந்து கொண்டு மணமக்களை வாழ்த்தி ஆசீர்வதிக்குமாறு
+        அன்புடன் அழைக்கிறோம்.
+      </p>
+      <div class="ornament">❦</div>
+    </section>
+
+    <section class="couple-section">
+      <div class="couple-photo reveal">
+        <img src="images/couple.jpeg" alt="Maha Bharathi and Karthi Kannan">
+      </div>
+      <div class="couple-text reveal">
+        <p class="section-kicker">THE COUPLE</p>
+        <h2>Maha Bharathi</h2>
+        <div class="amp dark">&amp;</div>
+        <h2>Karthi Kannan</h2>
+        <p class="tamil-copy">
+          அன்பும் புரிதலும் நிறைந்த புதிய வாழ்க்கைப் பயணத்தை
+          ஒன்றாக தொடங்கும் எங்கள் சிறப்பு நாளை உங்களுடன்
+          பகிர்ந்து கொள்கிறோம்.
+        </p>
+      </div>
+    </section>
+
+    <section class="details reveal">
+      <p class="section-kicker">SAVE THE DATE</p>
+      <h2>13 September 2026</h2>
+      <div class="calendar">
+        <div class="cal-day">13</div>
+        <div>
+          <strong>SEPTEMBER</strong>
+          <span>2026</span>
+        </div>
+      </div>
+      <p class="tamil-small dark-text">ஞாயிற்றுக்கிழமை</p>
+    </section>
+
+    <section class="events">
+      <div class="event-card reveal">
+        <div class="event-icon">🛕</div>
+        <p class="section-kicker">WEDDING CEREMONY</p>
+        <h2>திருமணம்</h2>
+        <p class="event-time">13.09.2026 • காலை 9:30 மணி</p>
+        <h3>Nattarasan Kottai Sivan Kovil</h3>
+        <p>Nattarasankottai</p>
+        <a class="outline-btn" target="_blank"
+           href="https://www.google.com/maps/search/?api=1&query=NattarasanKottai+SivanKovil">
+          📍 வழியைப் பார்க்க
+        </a>
+      </div>
+
+      <div class="event-card reveal">
+        <div class="event-icon">🌸</div>
+        <p class="section-kicker">RECEPTION</p>
+        <h2>வரவேற்பு</h2>
+        <p class="event-time">13.09.2026 • காலை 11:00 மணி</p>
+        <h3>Kandipatty kaliyamman Kovil</h3>
+        <p>Kandipatty</p>
+        <a class="outline-btn" target="_blank"
+           href="https://www.google.com/maps/search/?api=1&query=Kandipatty kaliyamman+Kandipatty">
+          📍 வழியைப் பார்க்க
+        </a>
+      </div>
+    </section>
+
+    <section class="invitation-images reveal">
+      <p class="section-kicker">OUR INVITATION</p>
+      <h2>அன்புடன் அழைக்கிறோம்</h2>
+      <div class="image-grid">
+        <img src="images/invitation-front.jpeg" alt="Wedding invitation">
+        <img src="images/invitation-details.jpeg" alt="Wedding invitation details">
+      </div>
+    </section>
+
+    <section class="countdown-section reveal">
+      <p class="section-kicker">COUNTDOWN TO OUR DAY</p>
+      <h2>திருமணத்திற்கு இன்னும்...</h2>
+      <div class="countdown" id="countdown">
+        <div><strong id="days">0</strong><span>நாட்கள்</span></div>
+        <div><strong id="hours">0</strong><span>மணி</span></div>
+        <div><strong id="minutes">0</strong><span>நிமிடம்</span></div>
+        <div><strong id="seconds">0</strong><span>விநாடி</span></div>
+      </div>
+    </section>
+
+    <section class="closing reveal">
+      <div class="closing-inner">
+        <p class="section-kicker">WITH BEST COMPLIMENTS</p>
+        <h2>உங்கள் வருகையே<br>எங்கள் மகிழ்ச்சி</h2>
+        <p>
+          தங்களின் அன்பான வருகையாலும், வாழ்த்துகளாலும்
+          எங்கள் திருமண நாளை சிறப்பிக்க வேண்டுகிறோம்.
+        </p>
+        <div class="ornament">♥</div>
+        <h3>Maha Bharathi <span>&amp;</span> Karthi Kannan</h3>
+        <p class="date-big small-date">13.09.2026</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Maha Bharathi ❤️ Karthi Kannan</p>
+    <p>13.09.2026 • Nattarasankottai</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

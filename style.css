@@ -1,0 +1,432 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --gold: #d8a93c;
+  --gold-light: #f4d783;
+  --cream: #fff8e8;
+  --brown: #3b1c0e;
+  --deep: #210d08;
+  --red: #7e1f17;
+  --text: #4c2b1c;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: "Noto Serif Tamil", serif;
+  color: var(--text);
+  background: var(--cream);
+  overflow-x: hidden;
+}
+
+img { max-width: 100%; display: block; }
+
+.hero {
+  min-height: 100svh;
+  position: relative;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  color: white;
+  background:
+    linear-gradient(135deg, rgba(40,10,3,.72), rgba(113,31,10,.40)),
+    url("images/invitation-front.jpeg") center/cover;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, transparent 0 28%, rgba(0,0,0,.35) 100%);
+}
+
+.hero-content {
+  position: relative;
+  width: min(92%, 650px);
+  padding: 44px 22px;
+  border: 1px solid rgba(244,215,131,.75);
+  background: rgba(38,10,4,.45);
+  backdrop-filter: blur(3px);
+  box-shadow: 0 0 60px rgba(0,0,0,.28);
+}
+
+.eyebrow, .section-kicker {
+  letter-spacing: 3px;
+  font-size: .78rem;
+  color: var(--gold-light);
+  font-family: "Playfair Display", serif;
+}
+
+.hero h1 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(2.7rem, 8vw, 5.6rem);
+  line-height: 1;
+  color: var(--gold-light);
+  font-weight: 500;
+  margin: 13px 0;
+  text-shadow: 0 3px 20px rgba(0,0,0,.35);
+}
+
+.amp {
+  font-family: "Playfair Display", serif;
+  color: var(--gold-light);
+  font-size: 2.4rem;
+  font-style: italic;
+}
+
+.date-big {
+  font-family: "Playfair Display", serif;
+  font-size: 1.45rem;
+  letter-spacing: 5px;
+  margin-top: 18px;
+}
+
+.tamil-small {
+  margin-top: 8px;
+  font-size: .95rem;
+}
+
+.gold-btn, .outline-btn {
+  display: inline-block;
+  text-decoration: none;
+  cursor: pointer;
+  margin-top: 25px;
+  padding: 12px 25px;
+  border: 1px solid var(--gold);
+  font-family: inherit;
+  transition: .25s;
+}
+
+.gold-btn {
+  background: var(--gold);
+  color: #2d1309;
+}
+
+.gold-btn:hover { transform: translateY(-2px); background: var(--gold-light); }
+
+.outline-btn {
+  color: var(--gold);
+  background: transparent;
+}
+
+.outline-btn:hover {
+  background: var(--gold);
+  color: var(--deep);
+}
+
+section {
+  padding: 85px 20px;
+}
+
+.intro {
+  text-align: center;
+  background: var(--cream);
+  max-width: 900px;
+  margin: auto;
+}
+
+.intro h2, .details h2, .invitation-images h2, .countdown-section h2 {
+  font-family: "Playfair Display", "Noto Serif Tamil", serif;
+  font-weight: 500;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  color: var(--red);
+  margin: 20px 0;
+}
+
+.intro > p:not(.section-kicker) {
+  max-width: 650px;
+  margin: auto;
+  line-height: 2;
+}
+
+.ornament {
+  color: var(--gold);
+  font-size: 2rem;
+  margin-top: 25px;
+}
+
+.couple-section {
+  min-height: 85vh;
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  gap: 0;
+  align-items: stretch;
+  padding: 0;
+  background: #f1e3c8;
+}
+
+.couple-photo img {
+  width: 100%;
+  height: 100%;
+  min-height: 650px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.couple-text {
+  display: grid;
+  place-content: center;
+  text-align: center;
+  padding: 50px;
+}
+
+.couple-text h2 {
+  font-family: "Playfair Display", "Noto Serif Tamil", serif;
+  color: var(--red);
+  font-size: clamp(2.3rem, 5vw, 4.4rem);
+  font-weight: 500;
+}
+
+.amp.dark { color: var(--gold); }
+
+.tamil-copy {
+  max-width: 470px;
+  line-height: 2;
+  margin-top: 25px;
+}
+
+.details {
+  text-align: center;
+  background:
+    linear-gradient(rgba(255,248,232,.93), rgba(255,248,232,.93)),
+    url("images/invitation-details.jpeg") center/cover;
+}
+
+.calendar {
+  width: min(90%, 460px);
+  margin: 35px auto 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  padding: 28px;
+  border: 1px solid var(--gold);
+  background: rgba(255,255,255,.55);
+}
+
+.cal-day {
+  font-family: "Playfair Display", serif;
+  font-size: 5rem;
+  color: var(--red);
+  line-height: 1;
+}
+
+.calendar strong, .calendar span {
+  display: block;
+  font-family: "Playfair Display", serif;
+  letter-spacing: 3px;
+}
+
+.calendar strong { font-size: 1.1rem; }
+.calendar span { margin-top: 8px; color: #8a6222; }
+
+.dark-text { color: var(--red); }
+
+.events {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+  background:
+    linear-gradient(rgba(45,13,7,.91), rgba(45,13,7,.95)),
+    url("images/invitation-front.jpeg") center/cover fixed;
+}
+
+.event-card {
+  text-align: center;
+  padding: 55px 25px;
+  border: 1px solid rgba(216,169,60,.65);
+  color: white;
+  background: rgba(20,5,2,.45);
+}
+
+.event-icon { font-size: 2.4rem; margin-bottom: 20px; }
+
+.event-card h2 {
+  color: var(--gold-light);
+  font-size: 2.3rem;
+  margin: 12px 0;
+}
+
+.event-card h3 {
+  font-family: "Playfair Display", serif;
+  color: #fff2cf;
+  font-size: 1.35rem;
+  margin-top: 20px;
+}
+
+.event-time {
+  color: var(--gold-light);
+  font-size: 1rem;
+}
+
+.invitation-images {
+  text-align: center;
+  background: #f7ecd7;
+}
+
+.image-grid {
+  max-width: 1050px;
+  margin: 35px auto 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.image-grid img {
+  width: 100%;
+  border: 5px solid white;
+  box-shadow: 0 10px 35px rgba(73,31,11,.15);
+}
+
+.countdown-section {
+  text-align: center;
+  color: white;
+  background:
+    linear-gradient(rgba(53,16,7,.92), rgba(53,16,7,.92)),
+    url("images/invitation-details.jpeg") center/cover;
+}
+
+.countdown-section h2 { color: var(--gold-light); }
+
+.countdown {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  max-width: 700px;
+  margin: 35px auto 0;
+  gap: 12px;
+}
+
+.countdown div {
+  border: 1px solid rgba(244,215,131,.55);
+  padding: 22px 8px;
+}
+
+.countdown strong {
+  display: block;
+  color: var(--gold-light);
+  font: 600 2.7rem "Playfair Display", serif;
+}
+
+.countdown span { font-size: .8rem; }
+
+.closing {
+  min-height: 75vh;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  background:
+    linear-gradient(rgba(100,23,8,.55), rgba(31,8,3,.88)),
+    url("images/couple.jpeg") center/cover;
+  color: white;
+}
+
+.closing-inner {
+  width: min(92%, 700px);
+  padding: 50px 25px;
+  border: 1px solid rgba(244,215,131,.65);
+  background: rgba(35,7,2,.55);
+}
+
+.closing h2 {
+  font-family: "Playfair Display", "Noto Serif Tamil", serif;
+  color: var(--gold-light);
+  font-size: clamp(2rem, 5vw, 3.6rem);
+  font-weight: 500;
+  margin: 20px 0;
+}
+
+.closing p:not(.section-kicker):not(.date-big) {
+  line-height: 2;
+}
+
+.closing h3 {
+  font: 500 2rem "Playfair Display", serif;
+  color: white;
+  margin-top: 20px;
+}
+
+.closing h3 span { color: var(--gold-light); }
+
+.small-date { font-size: 1rem; }
+
+footer {
+  padding: 25px;
+  text-align: center;
+  color: #efd48b;
+  background: #180704;
+  font-size: .8rem;
+  line-height: 1.9;
+}
+
+.music-btn {
+  position: fixed;
+  right: 18px;
+  top: 18px;
+  z-index: 100;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: 1px solid var(--gold-light);
+  background: rgba(45,12,4,.85);
+  color: var(--gold-light);
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+#loader {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  display: grid;
+  place-content: center;
+  gap: 18px;
+  text-align: center;
+  background: #240b05;
+  color: var(--gold-light);
+  transition: opacity .7s, visibility .7s;
+}
+
+#loader.hide { opacity: 0; visibility: hidden; }
+
+.loader-ring {
+  width: 48px;
+  height: 48px;
+  margin: auto;
+  border: 2px solid rgba(244,215,131,.25);
+  border-top-color: var(--gold-light);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.reveal {
+  opacity: 0;
+  transform: translateY(35px);
+  transition: opacity .9s ease, transform .9s ease;
+}
+
+.reveal.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 750px) {
+  .couple-section { grid-template-columns: 1fr; }
+  .couple-photo img { min-height: 520px; max-height: 75vh; }
+  .couple-text { padding: 65px 25px; }
+  .events { grid-template-columns: 1fr; }
+  .image-grid { grid-template-columns: 1fr; }
+  .countdown { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 480px) {
+  section { padding: 65px 15px; }
+  .hero-content { padding: 35px 15px; }
+  .hero h1 { font-size: 2.5rem; }
+  .calendar { gap: 18px; padding: 20px 10px; }
+  .cal-day { font-size: 4rem; }
+}
