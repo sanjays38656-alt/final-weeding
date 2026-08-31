@@ -34,7 +34,7 @@ img { max-width: 100%; display: block; }
   color: white;
   background:
     linear-gradient(135deg, rgba(40,10,3,.72), rgba(113,31,10,.40)),
-    url("images/invitation-front.jpeg") center/cover;
+    url("invitation-front.jpeg") center/cover;
 }
 
 .hero-overlay {
@@ -192,7 +192,7 @@ section {
   text-align: center;
   background:
     linear-gradient(rgba(255,248,232,.93), rgba(255,248,232,.93)),
-    url("images/invitation-details.jpeg") center/cover;
+    url("invitation-details.jpeg") center/cover;
 }
 
 .calendar {
@@ -231,7 +231,7 @@ section {
   gap: 25px;
   background:
     linear-gradient(rgba(45,13,7,.91), rgba(45,13,7,.95)),
-    url("images/invitation-front.jpeg") center/cover fixed;
+    url("invitation-front.jpeg") center/cover fixed;
 }
 
 .event-card {
@@ -286,7 +286,7 @@ section {
   color: white;
   background:
     linear-gradient(rgba(53,16,7,.92), rgba(53,16,7,.92)),
-    url("images/invitation-details.jpeg") center/cover;
+    url("invitation-details.jpeg") center/cover;
 }
 
 .countdown-section h2 { color: var(--gold-light); }
@@ -319,7 +319,7 @@ section {
   text-align: center;
   background:
     linear-gradient(rgba(100,23,8,.55), rgba(31,8,3,.88)),
-    url("images/couple.jpeg") center/cover;
+    url("couple.jpeg") center/cover;
   color: white;
 }
 
